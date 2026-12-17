@@ -1,9 +1,21 @@
 # Scrawl: local OCR for messy handwriting and structured documents
 
+<p>
+<img src="https://img.shields.io/badge/Python-3.9--3.11-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.9-3.11" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TrOCR-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="TrOCR" />
+<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+<img src="https://img.shields.io/badge/Runs-offline-2ea44f?style=flat-square" alt="Runs offline" />
+<img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT licence" />
+</p>
+
 Reads handwritten notes, typed letters and forms. It returns plain text and structured data: lines with
 confidence, `Label: value` fields, tables, and typed values such as dates, doses, blood pressure, phone
 numbers and emails. **Everything runs on this computer.** No GPU is needed, nothing is uploaded, and the
 web UI loads nothing from the internet.
+
+**Contents:** [Quick start](#quick-start) · [Command line](#command-line) · [Python](#python) · [How it works](#how-it-works) · [Measured accuracy](#measured-accuracy) · [Terrible handwriting](#getting-the-most-out-of-terrible-handwriting) · [Limits](#limits) · [Credits and licences](#credits-and-licences)
+
 
 | Part | Engine |
 |---|---|
@@ -457,6 +469,8 @@ SimpleHTR can be fine-tuned. Collect line images with their transcriptions in IA
 `models/line/`. A few hundred lines from the writers you care about usually help more than any setting.
 
 ## Credits and licences
+
+Scrawl's own code is released under the [MIT licence](LICENSE). The models and components it uses have their own licences:
 
 * [SimpleHTR](https://github.com/githubharald/SimpleHTR) by Harald Scheidl (MIT). Its code and
   pretrained line model are downloaded by `setup.sh`, pinned to the tested commit.
